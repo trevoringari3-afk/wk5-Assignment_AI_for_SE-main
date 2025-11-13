@@ -156,7 +156,7 @@ The AI development workflow followed the **CRISP-DM framework**:
 
 ## 👥 Contributors
 
-- **Trevor Michael** – Data Scientist / AI Developer / Software Engineer 
+- **Trevor Michael** – Data Scientist / AI Developer / Software Engineer / AI engineers
 - *Peer group collaboration as per PLP Academy requirements.*
 
 ---
